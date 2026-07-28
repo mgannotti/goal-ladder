@@ -1,0 +1,28 @@
+slug: goal-ladder
+title: Goal Ladder
+summary: Decompose a stated goal into quarterly, weekly, and daily commitments with checkpoints.
+version: 1.0.0
+public_safe: true
+type: skill
+category: personal-operations
+preview: screenshots/preview.png
+
+author:
+  alias: mgann
+  name: Michael Gannotti
+  role: SE
+  discipline: Principal Solution Engineer
+  segment: Any
+  ou: Scout AgentOps
+
+roles: [Any]
+purpose: [productivity, enablement]
+personas: [technical]
+outputs: [markdown, html-dashboard, json]
+requires: [python]
+setup: setup.md
+tags: [goals, planning, decomposition, checkpoints]
+capabilities: [reads-files, writes-files, shell]
+network_required: false
+cloud_writes: false
+source_pack: scout-personalops-kit

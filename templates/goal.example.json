@@ -1,0 +1,51 @@
+{
+  "goals": [
+    {
+      "statement": "Ship the streaming exporter to every customer",
+      "active": true,
+      "deadline": "2026-09-30",
+      "measures": [
+        "All exports stream with memory under 200MB"
+      ],
+      "commitments": {
+        "quarterly": [
+          "Roll streaming exporter to all tenants"
+        ],
+        "weekly": [
+          "Fix the chunk boundary bug",
+          "Run the export suite on staging"
+        ]
+      }
+    },
+    {
+      "statement": "Become better at systems design",
+      "active": true,
+      "commitments": {
+        "quarterly": [
+          "Read more"
+        ]
+      }
+    },
+    {
+      "statement": "Reduce on-call noise",
+      "active": true,
+      "deadline": "2026-06-01",
+      "measures": [
+        "Fewer than 3 pages per week"
+      ],
+      "commitments": {
+        "monthly": [
+          "Review alert thresholds"
+        ]
+      }
+    },
+    {
+      "statement": "Learn woodworking",
+      "active": true,
+      "measures": [
+        "Finish one piece"
+      ],
+      "commitments": {}
+    }
+  ]
+}
